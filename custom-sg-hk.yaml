@@ -1,0 +1,35 @@
+# SG（新加坡出口）profile：香港流媒体（TVB / myTV SUPER / Viu 等），走 HK 节点（OpenClash 里对应 HK-Proxies 组）
+# 数据源：运行 ./sync.py 生成 sg-hk.yaml，并并入 sg.list（Shadowrocket）
+payload:
+  - DOMAIN-SUFFIX,edu.hk
+  - DOMAIN-SUFFIX,tvb.com
+  - DOMAIN,scholar.google.com
+  - DOMAIN,mytvsuper.com
+  - DOMAIN-SUFFIX,tvbanywhere.com
+  - DOMAIN-SUFFIX,mytvsuper.com
+  - DOMAIN-SUFFIX,viu.com
+  - DOMAIN-SUFFIX,viutv.hk
+  - DOMAIN-SUFFIX,now.com
+  - DOMAIN-SUFFIX,rthk.hk
+  - DOMAIN-SUFFIX,hktv.com.hk
+  - DOMAIN-SUFFIX,j2.com
+  - DOMAIN-SUFFIX,pearl.tvb.com
+  - DOMAIN,www.mytvsuper.com
+  - DOMAIN,api.mytvsuper.com
+  - DOMAIN,uapi.mytvsuper.com
+  - DOMAIN-REGEX,.*\.edgeware\.tvb\.com$
+  - DOMAIN,content.jwplatform.com
+  - DOMAIN,videos-f.jwpsrv.com
+  - DOMAIN,mytvsuperlimited.hb.omtrdc.net
+  - DOMAIN,mytvsuperlimited.sc.omtrdc.net
+  - DOMAIN,bigbigchannel.com.hk
+  - DOMAIN,encoretvb.com
+  - DOMAIN,api.mytv.tvb.com
+  - IP-CIDR,14.136.141.200/32
+  - DOMAIN-SUFFIX,emarsys.net
+  - DOMAIN-SUFFIX,leadstecg.com
+  - DOMAIN-SUFFIX,omtrdc.net
+  - DOMAIN-SUFFIX,demdex.net
+  - DOMAIN-SUFFIX,graph.facebook.com
+  - DOMAIN-REGEX,.*youbor.*\.com$
+  - DOMAIN-REGEX,.*imasdk.*

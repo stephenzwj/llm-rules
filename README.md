@@ -11,13 +11,16 @@
 | `custom.yaml` + 上游 AI 规则集 + `custom-hk.yaml` | `hk.list` | HKV2 profile：默认直连，只有这份走代理 |
 | `custom-cn.yaml` | `cn.list` | CN profile：大陆直连清单 |
 | `custom-cn-proxy.yaml` | `cn-proxy.list` | CN profile：强制代理清单（防 `GEOIP,CN` 误判） |
+| `custom-sg-cn.yaml` | `sg-cn.yaml` | SG profile（OpenClash）：大陆流媒体 / 教育站，对应 `CN-Proxies` 组 |
+| `custom-sg-hk.yaml` | `sg-hk.yaml` | SG profile（OpenClash）：香港流媒体，对应 `HK-Proxies` 组 |
+| `custom-sg-cn.yaml` + `custom-sg-hk.yaml` | `sg.list` | SG profile（Shadowrocket）：上面两份合并，策略选 `PROXY`；`DOMAIN-REGEX` 是 mihomo 专有，已去掉 |
 
 上游 AI 规则集：blackmatrix7 的 OpenAI/Claude/Gemini/Copilot、jinxinkai 的 xAI/Muse、MetaCubeX 的 openai 与 category-ai-!cn。
 
 **只需要手动编辑 `custom*.yaml`**，生成物不要手改。
 
 - 本地更新：`./sync.py`（需要 python3 和 curl）
-- 自动更新：`.github/workflows/sync.yml` 每天 UTC 20:17 跑一次，`custom*.yaml` / `sync.py` 有 push 时也会跑，有变化就自动提交 `*.list` 和 `llm.yaml`
+- 自动更新：`.github/workflows/sync.yml` 每天 UTC 20:17 跑一次，`custom*.yaml` / `sync.py` 有 push 时也会跑，有变化就自动提交 `*.list`、`llm.yaml` 和 `sg-*.yaml`
 
 ## Clash / OpenClash
 
@@ -65,3 +68,15 @@ FINAL,PROXY
 ```
 
 LAN 的 4 条没有放进清单：它们故意不带 `no-resolve`（域名解析到内网 IP 时也要直连），而 `sync.py` 会给所有 IP-CIDR 自动补 `no-resolve`。
+
+### SG（默认直连，港/中流媒体走代理）
+
+```
+RULE-SET,<前缀>sg.list,PROXY
+# sg.list 没覆盖的个人补充域名
+GEOIP,HK,PROXY
+FINAL,DIRECT
+```
+
+OpenClash 对应 `rule-providers` 里的 `sg-cn`（→ `CN-Proxies`）和 `sg-hk`（→ `HK-Proxies`），都是 `behavior: classical`、`format: yaml`，
+URL 是 `<前缀>sg-cn.yaml` / `<前缀>sg-hk.yaml`。规则里 `sg-cn` 必须排在 `sg-hk` 前面（域名重叠时以前者为准，和旧配置一致）。
