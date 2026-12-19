@@ -1,0 +1,3 @@
+# 香港 profile（HKV2）专属追加项（数据源）。运行 ./sync.py 后与 llm 全部规则一起展开成 hk.list
+# 默认直连、只有被地区限制的服务才需要走代理；通用 AI 域名请加到 custom.yaml，这里只放 HK 独有的
+payload:
