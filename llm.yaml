@@ -140,7 +140,7 @@ payload:
   - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
 
-  # === category-ai-!cn (MetaCubeX) (202) ===
+  # === category-ai-!cn (MetaCubeX) (204) ===
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,ai.google.dev
@@ -284,6 +284,7 @@ payload:
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,spicywriter.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,suno.ai
   - DOMAIN-SUFFIX,suno.com
@@ -340,6 +341,7 @@ payload:
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
