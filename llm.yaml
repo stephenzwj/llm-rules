@@ -140,7 +140,7 @@ payload:
   - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
 
-  # === category-ai-!cn (MetaCubeX) (204) ===
+  # === category-ai-!cn (MetaCubeX) (205) ===
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,ai.google.dev
@@ -222,6 +222,7 @@ payload:
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
   - DOMAIN-SUFFIX,groq.com
