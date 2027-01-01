@@ -140,7 +140,7 @@ payload:
   - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
 
-  # === category-ai-!cn (MetaCubeX) (205) ===
+  # === category-ai-!cn (MetaCubeX) (206) ===
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,ai.google.dev
@@ -302,6 +302,7 @@ payload:
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,youmind.site
